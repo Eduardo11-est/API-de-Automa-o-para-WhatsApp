@@ -1,0 +1,42 @@
+# Ambientes Virtuais e Dependências
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+share/
+pip-selfcheck.json
+
+# Compilação e Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+
+# Arquivos do Banco de Dados Local
+*.db
+*.sqlite
+*.sqlite3
+
+# Configurações de Ambiente (Segredos e Senhas)
+.env
+
+# Configurações de IDEs (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Configurações de Agentes de IA
+.agents/
